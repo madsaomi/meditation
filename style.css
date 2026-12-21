@@ -236,7 +236,7 @@ body[data-time="night"] .aurora {
   border: 1px solid var(--line);
   box-shadow: 0 16px 40px -10px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.2);
   width: min(1080px, calc(100vw - 32px));
-  transition: all .3s ease;
+  transition: background-color .3s ease, border-color .3s ease, box-shadow .3s ease;
 }
 
 .brand {
@@ -261,7 +261,7 @@ body[data-time="night"] .aurora {
   color: var(--muted);
   padding: 6px 14px;
   border-radius: var(--radius-btn);
-  transition: all .2s ease;
+  transition: color .2s ease, background-color .2s ease;
 }
 .tb-nav a:hover,
 .tb-nav a.on {
@@ -318,7 +318,7 @@ body[data-time="night"] .aurora {
   border-radius: var(--radius-btn);
   cursor: pointer;
   border: 1px solid transparent;
-  transition: all .22s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform .22s cubic-bezier(0.16, 1, 0.3, 1), background-color .22s cubic-bezier(0.16, 1, 0.3, 1), border-color .22s cubic-bezier(0.16, 1, 0.3, 1), color .22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .22s cubic-bezier(0.16, 1, 0.3, 1);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -362,7 +362,7 @@ body[data-time="night"] .aurora {
   color: var(--text);
   cursor: pointer;
   backdrop-filter: blur(12px);
-  transition: all .2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1), background-color .2s cubic-bezier(0.16, 1, 0.3, 1), border-color .2s cubic-bezier(0.16, 1, 0.3, 1), color .2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .2s cubic-bezier(0.16, 1, 0.3, 1);
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -423,7 +423,7 @@ body[data-time="night"] .aurora {
   font-size: 12px;
 }
 .key-hint {
-  font-size: 10.5px;
+  font-size: 11px;
   opacity: 0.7;
   padding: 2px 6px;
   border-radius: 4px;
@@ -553,7 +553,7 @@ body[data-time="night"] .aurora {
   background: transparent;
   color: var(--muted);
   cursor: pointer;
-  transition: all .2s ease;
+  transition: color .2s ease, background-color .2s ease, box-shadow .2s ease;
   flex: 1;
 }
 .stage-tab:hover { color: var(--text); }
@@ -607,7 +607,7 @@ body[data-time="night"] .aurora {
   background: color-mix(in srgb, var(--text) 3%, transparent);
   color: var(--text);
   cursor: pointer;
-  transition: all .2s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform .2s cubic-bezier(0.16, 1, 0.3, 1), background-color .2s cubic-bezier(0.16, 1, 0.3, 1), border-color .2s cubic-bezier(0.16, 1, 0.3, 1), color .2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .mc-btn:hover {
   border-color: var(--accent);
@@ -893,7 +893,7 @@ body[data-time="night"] .bp-circle {
   background: color-mix(in srgb, var(--text) 4%, transparent);
   color: var(--muted);
   cursor: pointer;
-  transition: all .2s ease;
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease;
 }
 .qt-chip:hover {
   color: var(--text);
@@ -967,7 +967,7 @@ body[data-time="night"] .bp-circle {
   gap: 4px;
   cursor: pointer;
   position: relative;
-  transition: all .24s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform .24s cubic-bezier(0.16, 1, 0.3, 1), background-color .24s cubic-bezier(0.16, 1, 0.3, 1), border-color .24s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .24s cubic-bezier(0.16, 1, 0.3, 1);
   overflow: hidden;
   color: var(--text);
 }
@@ -1088,7 +1088,7 @@ body[data-time="night"] .bp-circle {
   cursor: pointer;
   font-family: inherit;
   font-size: 13.5px;
-  transition: all .22s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform .22s cubic-bezier(0.16, 1, 0.3, 1), background-color .22s cubic-bezier(0.16, 1, 0.3, 1), border-color .22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .22s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .tech:hover {
   border-color: var(--accent);
@@ -1186,7 +1186,7 @@ body[data-time="night"] .bp-circle {
   height: 8px;
   border-radius: 50%;
   background: color-mix(in srgb, var(--text) 20%, transparent);
-  transition: all .3s;
+  transition: width .3s ease, border-radius .3s ease, background-color .3s ease;
 }
 .dot.cur {
   width: 24px;
@@ -1328,7 +1328,7 @@ body[data-time="night"] .bp-circle {
   color: var(--text);
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
   pointer-events: none;
-  transition: all .3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: opacity .3s cubic-bezier(0.16, 1, 0.3, 1), transform .3s cubic-bezier(0.16, 1, 0.3, 1);
   z-index: 80;
 }
 #toast.show {
