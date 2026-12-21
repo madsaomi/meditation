@@ -12,16 +12,17 @@
 //  style.css / config.js — старые кеши удалятся автоматически.
 // ============================================================
 
-const CACHE_VERSION = 'v51';
+const CACHE_VERSION = 'v52';
+const ASSET_VERSION = '51';
 const CACHE_NAME = `tihiy-um-${CACHE_VERSION}`;
 
 const APP_SHELL = [
   './',
   'index.html',
-  `style.css?v=${CACHE_VERSION}`,
-  `app.js?v=${CACHE_VERSION}`,
-  `config.js?v=${CACHE_VERSION}`,
-  `manifest.webmanifest?v=${CACHE_VERSION}`,
+  `style.css?v=${ASSET_VERSION}`,
+  `app.js?v=${ASSET_VERSION}`,
+  `config.js?v=${ASSET_VERSION}`,
+  `manifest.webmanifest?v=${ASSET_VERSION}`,
   'icon.svg',
   'icon-192.png',
   'icon-512.png',
@@ -69,8 +70,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+          }
           return response;
         })
         .catch(() =>
@@ -109,9 +112,13 @@ self.addEventListener('fetch', (event) => {
       caches.open(CACHE_NAME).then(async (cache) => {
         const cached = await cache.match(request);
         if (cached) return cached;
-        const response = await fetch(request);
-        if (response.ok || response.type === 'opaque') cache.put(request, response.clone());
-        return response;
+        try {
+          const response = await fetch(request);
+          if (response.ok || response.type === 'opaque') cache.put(request, response.clone());
+          return response;
+        } catch {
+          return Response.error();
+        }
       })
     );
     return;
