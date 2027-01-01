@@ -12,8 +12,8 @@
 //  style.css / config.js — старые кеши удалятся автоматически.
 // ============================================================
 
-const CACHE_VERSION = 'v52';
-const ASSET_VERSION = '51';
+const CACHE_VERSION = 'v53';
+const ASSET_VERSION = '52';
 const CACHE_NAME = `tihiy-um-${CACHE_VERSION}`;
 
 const APP_SHELL = [

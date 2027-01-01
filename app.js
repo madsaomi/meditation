@@ -1619,10 +1619,10 @@ renderVoice();
 /* ------------------------- Тема под время суток ------------------------- */
 
 const TIME_GREETINGS = {
-  night:   "Доброй ночи 🌙",
-  morning: "Доброе утро ☀️",
-  day:     "Добрый день 🌤",
-  evening: "Добрый вечер ✨",
+  night:   "Доброй ночи",
+  morning: "Доброе утро",
+  day:     "Добрый день",
+  evening: "Добрый вечер",
 };
 
 function timeOfDayName() {
@@ -3145,7 +3145,9 @@ function playRakeScrape() {
     g.gain.linearRampToValueAtTime(0.0001, t0 + 0.12);
     src.connect(bp); bp.connect(g); g.connect(master);
     src.start(t0); src.stop(t0 + 0.14);
-  } catch {}
+  } catch (err) {
+    console.debug("playRakeScrape audio skipped:", err);
+  }
 }
 
 let waterTimer = 0;
@@ -3165,7 +3167,9 @@ function playWaterDrop() {
     g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.15);
     osc.connect(g); g.connect(master);
     osc.start(t0); osc.stop(t0 + 0.16);
-  } catch {}
+  } catch (err) {
+    console.debug("playWaterDrop audio skipped:", err);
+  }
 }
 
 /* ------------------------- 🌌 Полноэкранные живые сцены (Scenery) ------------------------- */

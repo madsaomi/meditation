@@ -47,3 +47,6 @@ scratch/
 tmp/
 
 *.tmp
+
+# Graphify local knowledge graph
+graphify-out/
