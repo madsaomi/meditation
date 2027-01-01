@@ -97,7 +97,7 @@ html { scroll-behavior: smooth; }
   text-decoration: none;
   z-index: 10001;
   border-radius: 10px;
-  font-weight: 700;
+  font-weight: 600;
   transition: top .2s ease;
   box-shadow: 0 10px 40px rgba(0,0,0,.5);
 }
@@ -240,9 +240,9 @@ body[data-time="night"] .aurora {
 }
 
 .brand {
-  font-weight: 800;
+  font-weight: 600;
   font-size: 15px;
-  letter-spacing: -0.3px;
+  letter-spacing: -0.2px;
   color: var(--text);
   display: flex;
   align-items: center;
@@ -270,7 +270,7 @@ body[data-time="night"] .aurora {
 }
 .tb-nav a.on {
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .tb-actions {
@@ -377,7 +377,7 @@ body[data-time="night"] .aurora {
   background: color-mix(in srgb, var(--accent) 22%, transparent);
   border-color: var(--accent);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
   box-shadow: 0 0 18px color-mix(in srgb, var(--accent) 32%, transparent);
 }
 /* Тихие иконки-кнопки: без постоянной рамки — проявляются при наведении */
@@ -500,7 +500,7 @@ body[data-time="night"] .aurora {
 }
 .card-head h2 {
   font-size: 19px;
-  font-weight: 700;
+  font-weight: 600;
   letter-spacing: -0.3px;
   color: var(--text);
   display: flex;
@@ -513,7 +513,7 @@ body[data-time="night"] .aurora {
   background: color-mix(in srgb, var(--accent) 12%, transparent);
   padding: 2px 7px;
   border-radius: 6px;
-  font-weight: 700;
+  font-weight: 600;
 }
 .center-head {
   flex-direction: column;
@@ -566,8 +566,8 @@ body[data-time="night"] .aurora {
 /* ── 8. ДЫХАТЕЛЬНЫЙ HERO: APPLE BREATHE & LUMINOUS ORB ───────── */
 .hero-title {
   font-size: 26px;
-  font-weight: 800;
-  letter-spacing: -0.5px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
   color: var(--text);
 }
 .hero-sub {
@@ -585,11 +585,10 @@ body[data-time="night"] .aurora {
   gap: 6px;
 }
 .mc-label {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 500;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.6px;
+  letter-spacing: 0;
 }
 .mc-chips {
   display: flex;
@@ -618,7 +617,7 @@ body[data-time="night"] .aurora {
   background: color-mix(in srgb, var(--accent) 20%, transparent);
   border-color: var(--accent);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
   box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 30%, transparent);
 }
 .mc-rec {
@@ -713,7 +712,7 @@ body[data-time="night"] .bp-circle {
 
 .breath-circle .breath-label {
   font-size: 20px;
-  font-weight: 700;
+  font-weight: 600;
   color: #ffffff;
   text-shadow: 0 2px 14px rgba(0, 0, 0, 0.5);
   letter-spacing: 0.5px;
@@ -841,10 +840,9 @@ body[data-time="night"] .bp-circle {
 }
 .timer-center #timerText {
   font-size: 36px;
-  font-weight: 800;
-  letter-spacing: 1px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
   font-variant-numeric: tabular-nums;
-  text-shadow: 0 0 24px color-mix(in srgb, var(--accent) 30%, transparent);
 }
 .timer-end-time {
   font-size: 11.5px;
@@ -870,10 +868,9 @@ body[data-time="night"] .bp-circle {
 }
 .mix-label {
   font-size: 12px;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: .5px;
+  letter-spacing: 0;
 }
 
 /* ── 10. BENTO 1: МЫСЛЬ ДНЯ ───────────────────────────────────── */
@@ -1269,7 +1266,7 @@ body[data-time="night"] .bp-circle {
   border: 1px solid var(--line);
   box-shadow: 0 24px 50px rgba(0, 0, 0, 0.3);
 }
-.sp-title { font-weight: 700; font-size: 16px; margin-bottom: 14px; }
+.sp-title { font-weight: 600; font-size: 16px; margin-bottom: 14px; }
 .sp-group { margin-bottom: 14px; }
 .sp-label { font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 6px; display: block; }
 .dim-range { width: 100%; accent-color: var(--accent); }
@@ -1301,7 +1298,7 @@ body[data-time="night"] .bp-circle {
 }
 .nm-time {
   font-size: 72px;
-  font-weight: 800;
+  font-weight: 600;
   color: color-mix(in srgb, var(--accent) 80%, #ffffff);
   text-shadow: 0 0 40px color-mix(in srgb, var(--accent) 60%, transparent);
 }
@@ -1430,7 +1427,7 @@ body.focus-mode .focus-exit { display: flex; }
   background: color-mix(in srgb, var(--accent) 24%, transparent);
   border-color: var(--accent);
   color: var(--accent);
-  font-weight: 700;
+  font-weight: 600;
   box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 30%, transparent);
 }
 
@@ -1474,7 +1471,7 @@ body.focus-mode .focus-exit { display: flex; }
   background: color-mix(in srgb, var(--accent) 32%, transparent);
   border-color: var(--accent);
   color: #ffffff;
-  font-weight: 700;
+  font-weight: 600;
 }
 .scenery-exit {
   padding: 6px 14px;
@@ -1594,13 +1591,6 @@ body.focus-mode .focus-exit { display: flex; }
 }
 .quote.quote-in { animation: fadeUp .5s ease; }
 
-/* ── Приглашающее дыхание главной кнопки в покое ── */
-@keyframes ctaGlow {
-  0%, 100% { box-shadow: 0 10px 24px -4px color-mix(in srgb, var(--accent) 45%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
-  50%      { box-shadow: 0 16px 40px -4px color-mix(in srgb, var(--accent) 72%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
-}
-#breathBtn:not(:hover) { animation: ctaGlow 3.2s ease-in-out infinite; }
-
 /* ── Стрик-пилль: лёгкий bump при завершённой практике ── */
 @keyframes pillBump {
   50% { transform: scale(1.16); }
@@ -1694,7 +1684,7 @@ body.focus-mode .focus-exit { display: flex; }
 .stat-box b {
   display: block;
   font-size: 21px;
-  font-weight: 800;
+  font-weight: 600;
   color: var(--accent);
   font-variant-numeric: tabular-nums;
   letter-spacing: -0.3px;
@@ -1760,7 +1750,7 @@ body.focus-mode .focus-exit { display: flex; }
 /* Бейдж отсутствия сети */
 .offline-badge {
   font-size: 11.5px;
-  font-weight: 700;
+  font-weight: 600;
   color: #f87171;
   background: color-mix(in srgb, #f87171 12%, transparent);
   border: 1px solid color-mix(in srgb, #f87171 32%, transparent);
